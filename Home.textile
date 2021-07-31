@@ -1,4 +1,4 @@
 Сделаю любого телеграм бота
 I will make any telegram bot
-https://t.me/jolygmanka":https://t.me/jolygmanka
-bot - https://t.me/GmankaExampleBot
+"https://t.me/jolygmanka":https://t.me/jolygmanka
+bot - "https://t.me/GmankaExampleBot":https://t.me/GmankaExampleBot
